@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.296](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.295...0.3.296) (2026-12-05)
+
+
+### Bug Fixes
+
+* **anthropic:** fallback_models no longer fails requests on Claude models that don't support it ([#6977](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6977)) ([0580e0c](https://github.com/UKGovernmentBEIS/inspect_ai/commit/0580e0c07c27ba4db7184e62a81c1d3c5faaf4fa))
+* **anthropic:** the refusal hint suggests a fallback model the requested model permits ([#7001](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7001)) ([53e2ed5](https://github.com/UKGovernmentBEIS/inspect_ai/commit/53e2ed570b77fc548aad667375f11e24eb6218c6))
+* **anthropic:** web_search no longer fails with a 400 on Bedrock ([#6978](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6978)) ([558d40d](https://github.com/UKGovernmentBEIS/inspect_ai/commit/558d40d77dcbb0d2f884e8e45943101982d79a39))
+* **bedrock:** Claude no longer stops at 2,048 output tokens ([#6946](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6946)) ([9a2ae81](https://github.com/UKGovernmentBEIS/inspect_ai/commit/9a2ae81b7b617cd567fc0937d6bec721267fed10))
+* **bedrock:** reasoning_effort now enables thinking on Claude 3.7 to 4.5 ([#6988](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6988)) ([2ee1c7f](https://github.com/UKGovernmentBEIS/inspect_ai/commit/2ee1c7fa2297cb3b26bad7a1ee4b81a09e04356a))
+* **bedrock:** warn when reasoning_effort is ignored for an unrecognized model family ([#6997](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6997)) ([fb3d8a1](https://github.com/UKGovernmentBEIS/inspect_ai/commit/fb3d8a13a6d4ed41d61bca299ec2e9ba2e3491df))
+* exec_remote kill and output races ([#6347](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6347)) ([e6f963d](https://github.com/UKGovernmentBEIS/inspect_ai/commit/e6f963d25770fe525566a0b5a692386ae80c6760))
+* samples waiting on a sentinel sidecar's question to a person no longer block other samples' model calls ([#6994](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6994)) ([07c4084](https://github.com/UKGovernmentBEIS/inspect_ai/commit/07c4084469d1bdb264a70fc34911b5c1bb755150))
+
 ## [0.3.295](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.294...0.3.295) (2026-12-04)
 
 
